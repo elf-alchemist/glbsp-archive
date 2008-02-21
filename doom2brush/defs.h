@@ -51,5 +51,6 @@
 #include "util.h"
 #include "wad.h"
 #include "level.h"
+#include "brush.h"
 
 #endif /* __DM2BR_DEFS_H__ */
